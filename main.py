@@ -1,2 +1,2 @@
 print("Hello world!")
-print("Version 1.0")
+print("Version 2.5")
